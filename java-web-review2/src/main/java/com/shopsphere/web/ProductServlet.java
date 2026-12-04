@@ -1,0 +1,3 @@
+package com.shopsphere.web;
+import com.shopsphere.dao.ProductDAO;import javax.servlet.*;import javax.servlet.annotation.WebServlet;import javax.servlet.http.*;import java.io.IOException;
+@WebServlet("/products") public class ProductServlet extends HttpServlet {private final ProductDAO dao=new ProductDAO();protected void doGet(HttpServletRequest req,HttpServletResponse resp)throws ServletException,IOException{try{req.setAttribute("products",dao.search(req.getParameter("q"),req.getParameter("category"),req.getParameter("sort")));req.getRequestDispatcher("/WEB-INF/views/products.jsp").forward(req,resp);}catch(Exception e){throw new ServletException("Unable to load products",e);}}}
