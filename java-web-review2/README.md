@@ -9,7 +9,8 @@ Java 11 + Servlet 4 + JSP/JSTL + JDBC + MySQL 8; deploy on Tomcat 9.
 - Modular model/DAO/utility/servlet layers
 
 ## Setup
-1. Run `mysql -u root -p < database/shopsphere.sql`.
+1. From the repository root, enter the module: `cd java-web-review2`.
+2. Run `mysql -u root -p < database/shopsphere.sql`.
 2. Set SHOPSPHERE_DB_URL, SHOPSPHERE_DB_USER and SHOPSPHERE_DB_PASSWORD.
 3. Run `mvn clean package`; deploy target/shopsphere.war to Tomcat 9.
 4. Visit http://localhost:8080/shopsphere/products.
