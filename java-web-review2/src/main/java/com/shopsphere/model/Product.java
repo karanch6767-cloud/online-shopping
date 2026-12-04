@@ -1,0 +1,3 @@
+package com.shopsphere.model;
+import java.math.BigDecimal;
+public class Product {private final int id,stock;private final String name,category,description,imageUrl;private final BigDecimal price;public Product(int id,String name,String category,String description,BigDecimal price,int stock,String imageUrl){this.id=id;this.name=name;this.category=category;this.description=description;this.price=price;this.stock=stock;this.imageUrl=imageUrl;}public int getId(){return id;}public int getStock(){return stock;}public String getName(){return name;}public String getCategory(){return category;}public String getDescription(){return description;}public BigDecimal getPrice(){return price;}public String getImageUrl(){return imageUrl;}}
